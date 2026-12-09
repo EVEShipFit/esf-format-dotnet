@@ -9,6 +9,7 @@ public class SdeTest
         { "Rifter", 6, 25, [5779], Kind.Hull },
         { "Astrahus", 65, 1657, [6565], Kind.Hull },
         { "Small Secure Container", 2, 340, [649], Kind.Container },
+        { "Small Mobile Siphon Unit", 22, 1247, [], Kind.Container },
         { "Hecate Sharpshooter Mode", 7, 1306, [6010], Kind.Mode },
         { "Tengu Defensive - Covert Reconfiguration", 32, 954, [896], Kind.Sub },
         { "200mm AutoCannon II", 7, 55, [16, 12, 34], Kind.High },
