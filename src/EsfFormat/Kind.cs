@@ -13,7 +13,8 @@ public enum Kind
     /// <summary>A container that can carry another fit, like a Small Secure Container.</summary>
     /// <remarks>
     /// SDE group <c>Cargo Container</c> (12), <c>Secure Cargo Container</c> (340),
-    /// <c>Audit Log Secure Container</c> (448) or <c>Freight Container</c> (649).
+    /// <c>Audit Log Secure Container</c> (448) or <c>Freight Container</c> (649), or SDE category
+    /// <c>Deployable</c> (22), like a Mobile Depot or a Small Mobile Siphon Unit.
     /// </remarks>
     Container,
 

@@ -130,7 +130,8 @@ new Entry(typeId) { Location = Esi.Location(flag) ?? Location.Cargo, Slot = Esi.
 A flag that is not inside a ship, like `Hangar`, gives `null`; the example
 puts those items in the cargo hold.
 
-Only a ship, structure or container can be a fit's hull. Check
+Only a ship, structure or container (which includes a deployable, like a Mobile
+Depot) can be a fit's hull. Check
 `catalog.TypeById(typeId)?.Kind.CanBeHull() == true` before you use a type as one.
 
 ## Tests
@@ -138,7 +139,7 @@ Only a ship, structure or container can be a fit's hull. Check
 The test cases live in [esf-format](https://github.com/EVEShipFit/esf-format):
 
 ```
-git clone --branch v1.0 https://github.com/EVEShipFit/esf-format
+git clone --branch v1.3 https://github.com/EVEShipFit/esf-format
 dotnet build tests/EsfFormat.Program -c Release
 uv run --project esf-format/tools esf-test -- dotnet tests/EsfFormat.Program/bin/Release/net10.0/esf-program.dll
 dotnet format --verify-no-changes

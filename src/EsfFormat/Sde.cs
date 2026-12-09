@@ -9,6 +9,7 @@ public static class Sde
     private const int CategoryCharge = 8;
     private const int CategoryDrone = 18;
     private const int CategoryImplant = 20;
+    private const int CategoryDeployable = 22;
     private const int CategorySubsystem = 32;
     private const int CategoryStructure = 65;
     private const int CategoryStructureModule = 66;
@@ -48,6 +49,7 @@ public static class Sde
             _ => categoryId switch
             {
                 CategoryShip or CategoryStructure => EsfFormat.Kind.Hull,
+                CategoryDeployable => EsfFormat.Kind.Container,
                 CategoryModule or CategoryStructureModule => SlotKind(effectIds),
                 CategorySubsystem => EsfFormat.Kind.Sub,
                 CategoryDrone => EsfFormat.Kind.Drone,
